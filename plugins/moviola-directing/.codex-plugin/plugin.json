@@ -1,13 +1,13 @@
 {
   "name": "moviola-directing",
-  "version": "0.1.55",
+  "version": "0.1.59",
   "description": "Direct MOVIOLA Drafts with the shared Assistant Director manual and canonical Directing Rules.",
   "author": {
     "name": "MOVIOLA",
-    "url": "https://github.com/creativeself-kim"
+    "url": "https://github.com/moviola-studios"
   },
-  "homepage": "https://github.com/creativeself-kim/moviola-directing",
-  "repository": "https://github.com/creativeself-kim/moviola-directing",
+  "homepage": "https://github.com/moviola-studios/skills",
+  "repository": "https://github.com/moviola-studios/skills",
   "keywords": ["moviola", "storyboard", "directing", "assistant-director"],
   "skills": "./skills/",
   "interface": {

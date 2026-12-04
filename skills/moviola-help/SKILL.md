@@ -98,7 +98,7 @@ disable-model-invocation: true
 | 지난 터미널에선 됐는데 여기선 안 된다 | `MOVIOLA_PAT` 은 셸마다 따로다 | `export` 를 셸 프로필에 넣는다 |
 | 등록은 됐는데 안 된다 | 등록이 꼬였다 | Claude Code 는 `claude mcp remove moviola --scope user` 뒤 다시 `claude mcp add`, Codex 는 `codex mcp remove moviola` 뒤 다시 `codex mcp add` |
 | 표본 조건 검색이나 컷 리듬 추천 도구가 없다 | 이 연결의 도구 목록(profile)에 없다. MCP 안내의 `[이 연결의 도구 목록]` 줄이 어느 쪽인지 말한다 | `X-Moviola-Profile` 헤더에 `advanced`(`search_directing_samples` · `list_directing_samples`) 또는 `recommend`(`recommend_cut_rhythm`)를 넣고 다시 붙는다. `recommend` 라면 Claude Code 는 MCP 설정의 `headers` 에 `"X-Moviola-Profile": "recommend"`, Codex 는 `config.toml` 의 `[mcp_servers.moviola]` 아래 `http_headers = { "X-Moviola-Profile" = "recommend" }` 다. Codex 는 `headers` 키를 경고 없이 버린다 |
-| 서버가 스킬이 없다거나 낡았다고 한다 | 스킬이 안 깔렸거나 옛 판이다 | `npx skills add creativeself-kim/moviola-directing --skill '*' --agent claude-code cursor codex --global --yes` 를 다시 돌린다. 플러그인으로 깔았으면 `claude plugin update moviola-directing@moviola`, Codex 는 `codex plugin marketplace upgrade` 뒤 `codex plugin add moviola-directing@moviola` |
+| 서버가 스킬이 없다거나 낡았다고 한다 | 스킬이 안 깔렸거나 옛 판이다 | `npx skills add moviola-studios/skills --skill '*' --agent claude-code cursor codex --global --yes` 를 다시 돌린다. 플러그인으로 깔았으면 `claude plugin update moviola-directing@moviola`, Codex 는 `codex plugin marketplace upgrade` 뒤 `codex plugin add moviola-directing@moviola` |
 | 명령이 안 불린다, Codex 에서 `Unrecognized command`, Codex 가 명령을 평문으로 받는다 | Codex 는 스킬을 `/` 가 아니라 `$` 로 부른다. Codex 플러그인 설치에서 `moviola-directing:` 접두어 없이 부르면 오류 없이 평문으로 간다. 아니면 스킬이 다 안 깔렸다 | Codex 는 `$moviola-help` 로 부른다. 플러그인이면 `/moviola-directing:moviola-help`(Codex 는 `$moviola-directing:moviola-help`). 그래도 없으면 위 설치 명령을 다시 돌리고 세션을 새로 연다 |
 | 옛 `.blend` 씬에서 Blender 실행기가 없다, 켜진 `moviola_vcam` 이 0개 · 둘 이상, `Unknown Scene command`, `ModuleNotFoundError` | 그 씬을 이어 갈 로컬 Blender 쪽 준비가 덜 됐다. 새 3D 씬은 Blender 가 필요 없다 | [scene-3d-sketch.md 8절](../moviola-directing/references/scene-3d-sketch.md#8--older-work-in-blender)의 처방을 따른다 |
 | 도구는 되는데 규약을 안 따른다 | MCP 연결과 스킬은 따로 깐다 | 위 설치 명령으로 스킬을 깐다 |
@@ -108,8 +108,8 @@ disable-model-invocation: true
 1. 설치된 판을 [moviola-directing](../moviola-directing/SKILL.md) 첫머리의
    `Skill version` 에서 읽는다.
 2. 공개 저장소의 Release 를 읽는다. 태그는 `v<판>` 이다. `gh` 가 있으면
-   `gh release list --repo creativeself-kim/moviola-directing` 과 `gh release view`, 없으면
-   `curl -s "https://api.github.com/repos/creativeself-kim/moviola-directing/releases?per_page=50"`.
+   `gh release list --repo moviola-studios/skills` 과 `gh release view`, 없으면
+   `curl -s "https://api.github.com/repos/moviola-studios/skills/releases?per_page=50"`.
 3. 판은 자리마다 숫자로 견준다 — `0.1.10` 이 `0.1.9` 보다 새것이다. 설치된 판보다 새
    Release 가 있으면 최신부터 그 본문을 감독의 말로 줄여 보여 주고, 업데이트는 '잘 안 돼'
    표의 스킬 줄을 가리킨다. 없으면 최신이라고 말하고 멈춘다. 설치된 판이 공개 Release 보다

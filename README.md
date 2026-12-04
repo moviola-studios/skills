@@ -50,7 +50,7 @@ needs no token and no settings page, so it comes first.
 ## Install the skill
 
 ```bash
-npx skills add creativeself-kim/moviola-directing \
+npx skills add moviola-studios/skills \
   --skill '*' \
   --agent claude-code cursor codex \
   --global \
@@ -89,14 +89,14 @@ instead, which puts installs and updates in one listing. Either path is enough o
 own, so there is no reason to install both. In Claude Code:
 
 ```
-/plugin marketplace add creativeself-kim/moviola-directing
+/plugin marketplace add moviola-studios/skills
 /plugin install moviola-directing@moviola
 ```
 
 For Codex, in a shell:
 
 ```bash
-codex plugin marketplace add creativeself-kim/moviola-directing --ref main
+codex plugin marketplace add moviola-studios/skills --ref main
 codex plugin add moviola-directing@moviola
 ```
 
