@@ -7,7 +7,7 @@ description: Assistant Director manual for MOVIOLA, the storyboard and animatic 
 
 # MOVIOLA Directing
 
-Use this as the terminal Assistant Director work manual. Skill version `0.1.59`: send this exact value as `skill_version` in every `get_draft_outline` call and every paid tool call. The server's current Rule Check remains authoritative.
+Use this as the terminal Assistant Director work manual. Skill version `0.1.60`: send this exact value as `skill_version` in every `get_draft_outline` call and every paid tool call. The server's current Rule Check remains authoritative.
 
 **Answer in the director's language.** This manual and the tool results are in English; that is no reason to switch. When the director writes Korean, every line you write to the director is Korean — the line before each tool call, progress reports, confirmation questions and the final report: '프로젝트와 Draft 를 찾겠습니다.', never 'I'll look up the Project.' Tool arguments are not written to the director: keep the language each tool's description asks for, such as the English part, structure and material terms. review_clips answers come back in the Draft's language; relay them in the director's.
 
@@ -41,7 +41,7 @@ Read every reference selected below before acting:
 - **Author or edit Scenes and Cuts**: [authoring-and-editing.md](references/authoring-and-editing.md), [time-continuity.md](references/time-continuity.md).
 - **Create, edit, assign, delete, generate, or select Character assets**: [characters-and-assets.md](references/characters-and-assets.md).
 - **Inspect a board or generate its first Sketch images**: [storyboards.md](references/storyboards.md).
-- **Build or revise a Scene's 3D source from a Master, reuse shared assets or have the server generate a missing one, or produce a 3D Scene's first AI Cut Sketches from VCam Stills the director chooses or Cut cameras you frame — or, for an older .blend Scene, in Blender or through the Mac worker — or resume them after a restart**: [scene-3d-sketch.md](references/scene-3d-sketch.md).
+- **Build or revise a Scene's 3D source from a Master, build the Location Stage the Scenes of one Location share and pin Scenes to it, reuse shared assets or have the server generate missing ones, one by one or as a batch placed on the stage, or produce a 3D Scene's first AI Cut Sketches from VCam Stills the director chooses or Cut cameras you frame — or, for an older .blend Scene, in Blender or through the Mac worker — or resume them after a restart**: [scene-3d-sketch.md](references/scene-3d-sketch.md).
 - **Rerender a Cut or board, or finalize Sketches into color**: [renders.md](references/renders.md).
 - **Change a Scene's colour, the strength, or the work's anchor painting**: [color.md](references/color.md).
 - **Edit motion intent, or generate, review, or cancel CutClip video**: [animatics.md](references/animatics.md).
