@@ -2,7 +2,7 @@
 
 # Canonical Directing Rules
 
-Use skill version `0.1.62` in every `get_draft_outline` call and every paid tool call.
+Use skill version `0.1.63` in every `get_draft_outline` call and every paid tool call.
 
 ## Cut splitting flow
 
