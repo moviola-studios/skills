@@ -120,7 +120,7 @@ disable-model-invocation: true
 
 **Blender 는 보지 않는다.** 새 3D 씬은 서버가 짓고 그려서 Blender 가 필요 없다. 원본이
 옛 `.blend` 인 씬을 이 컴퓨터의 Blender 로 이어 갈 때만 필요하고, 그 준비와 처방은
-[scene-3d-sketch.md 8절](../moviola-directing/references/scene-3d-sketch.md#8--older-work-in-blender)이
+[scene-3d-blender.md 8절](../moviola-directing/references/scene-3d-blender.md#8--older-work-in-blender)이
 든다.
 
 ### 2. 추천을 먼저 대고 항목마다 묻는다

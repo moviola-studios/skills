@@ -17,7 +17,7 @@ Nothing here bakes a pixel, and nothing here is lost.
 Two decisions exist: which painting, and how strongly.
 
 - Do not ask whether to grade — nobody makes that decision. The first of the two is yours to raise before this Draft's first Final Render rather than to wait for.
-- **'이 작품엔 어떤 그림이 어울려?' is recommend_color_anchors.** Twelve come back ranked by this Draft's Scene feelings and its genre, each with whyItRanks and expects. It is only a read, so show the first few with why they rank and let the director move — do not pass the top one on as the answer. Which painting goes on which Scene is list_color_samples.
+- **'이 작품엔 어떤 그림이 어울려?' is recommend_color_anchors.** Twelve come back ranked by this Draft's Scene feelings and its genre, and among the close ones by how tight a colour set of its Scene count is, each with whyItRanks and expects. It is only a read, so show the first few with why they rank and let the director move — do not pass the top one on as the answer. Which painting goes on which Scene is list_color_samples.
 - **When no anchor was chosen, computation stands one up** from the Scene's feeling and the genre, calling no model. The response says it has not been chosen and which one is standing — do not pass that on as the director's own choice.
 - **Changing the anchor painting is confirmed.** One set_project_color_anchor swaps the whole set and re-tints every Scene. Name the painting and this Draft's Scene count before calling, and pass on which hand-set Scene the change dropped.
 

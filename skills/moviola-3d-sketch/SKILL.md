@@ -17,10 +17,11 @@ AI Sketch 까지 가는 절차를 이름으로 부르는 자리다. 절차는 `m
 그 파일이 없으면 `moviola-directing` 스킬이 안 깔린 것이다 — 멈추고 감독에게 설치를
 권한다.
 
-### 2. 3D Sketch 절차를 끝까지 읽는다
+### 2. 3D 시작 장을 끝까지 읽는다
 
-[../moviola-directing/references/scene-3d-sketch.md](../moviola-directing/references/scene-3d-sketch.md)
-를 끝까지 읽고 그대로 따른다.
+[../moviola-directing/references/scene-3d-start.md](../moviola-directing/references/scene-3d-start.md)
+를 끝까지 읽고 그대로 따른다. 모델 · 공간 · 구도와 Sketch · 옛 Blender 장은 시작 장이 정한 대로 그 단계에
+닿았을 때만 읽는다.
 
 ### 3. 시작 대상을 잡는다
 
